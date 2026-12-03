@@ -34,11 +34,14 @@ To create the solid model from given drawing and section the solid model
 
  12. Go to the Solid workspace, select the Revolve tool and click on the closed wine glass profile. Then choose the vertical construction line as the axis to rotate the sketch.
  13. Set the revolve angle to 360° and click OK. This will complete the 3D wine glass, including its base, stem and curved bowl.
+     
  <img width="313" height="413" alt="image" src="https://github.com/user-attachments/assets/c823b3ee-ebe0-4f85-931c-ce62dc912dd0" />
 
 
  14.Move to new and click drawing and make drawing sketches
+ 
  <img width="351" height="222" alt="image" src="https://github.com/user-attachments/assets/f71d5495-d1ea-4b2f-91a3-efc22263f0c1" />
+ 
  <img width="344" height="220" alt="image" src="https://github.com/user-attachments/assets/dcb71da2-2efb-4f22-9363-e6c8f84d189f" />
 
 
